@@ -1,0 +1,1 @@
+Quality of work by **[Themecat_Info/Themecat Info](http://themeforest.net/user/themecat_info/?ref=themecat_info)**.
